@@ -11,13 +11,9 @@ class exerciseController extends Controller
         $title = "Welcome to Laravel"; 
         $users = ["John", "Jane", "Mark"]; 
         return view('exercise', compact('title', 'users')); // becomes a Blade variable
-
-        Route::post('/user', function () { 
-    $name = request('name'); // or request()->input('name') 
-    $age = request('age'); 
-    return compact('name', 'age'); 
-});
     } 
+
+    
 
     
 
